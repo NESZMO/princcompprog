@@ -1,0 +1,23 @@
+[
+    {
+        "type": "Alcohol",
+        "id": 1,
+        "name": "Vodka",
+        "price": 10000,
+        "quantity": 74
+    },
+    {
+        "type": "Alcohol",
+        "id": 2,
+        "name": "Safari",
+        "price": 20000,
+        "quantity": 120
+    },
+    {
+        "type": "SoftDrink",
+        "id": 3,
+        "name": "Zanzi",
+        "price": 5000,
+        "quantity": 89
+    }
+]
